@@ -326,29 +326,34 @@ Item {
 
         // --- SETTINGS MODE ---
         Flickable {
+            id: settingsFlick
             visible: root.mode === "settings"
             Layout.fillWidth: true
             Layout.fillHeight: true
             clip: true
-            contentWidth: width
+            contentWidth: settingsFlick.width
             contentHeight: settingsGrid.implicitHeight
+            interactive: contentHeight > height
             boundsBehavior: Flickable.StopAtBounds
 
             GridLayout {
                 id: settingsGrid
-                width: parent.width
-                height: Math.max(parent.height, implicitHeight)
+                width: settingsFlick.width
+                height: Math.max(settingsFlick.height, implicitHeight)
                 columns: width < 620 ? 1 : 2
                 columnSpacing: 12
                 rowSpacing: 10
 
                 IslandCard {
                     Layout.fillWidth: true
-                    Layout.fillHeight: true
+                    Layout.fillHeight: settingsGrid.columns === 2
+                    Layout.minimumHeight: layoutCardCol.implicitHeight + padding * 2
+                    Layout.preferredHeight: Math.max(152, layoutCardCol.implicitHeight + padding * 2)
                     padding: 10
                     hoverHighlight: false
 
                     ColumnLayout {
+                        id: layoutCardCol
                         anchors.fill: parent
                         spacing: 7
 
@@ -479,11 +484,14 @@ Item {
 
                 IslandCard {
                     Layout.fillWidth: true
-                    Layout.fillHeight: true
+                    Layout.fillHeight: settingsGrid.columns === 2
+                    Layout.minimumHeight: themeCardCol.implicitHeight + padding * 2
+                    Layout.preferredHeight: Math.max(152, themeCardCol.implicitHeight + padding * 2)
                     padding: 10
                     hoverHighlight: false
 
                     ColumnLayout {
+                        id: themeCardCol
                         anchors.fill: parent
                         spacing: 7
 
