@@ -65,12 +65,19 @@ jobs:
           echo "Building version ${VERSION} for ${{ matrix.distro }}"
 
       - name: Build RPM in ${{ matrix.distro }} container
+        env:
+          PREP_CMD: ${{ matrix.prep_cmd }}
+          PKG_VERSION: ${{ steps.ver.outputs.version }}
+          DIST_TAG: ${{ matrix.dist_tag }}
         run: |
           docker run --rm \
+            -e PREP_CMD \
+            -e PKG_VERSION \
+            -e DIST_TAG \
             -v "${GITHUB_WORKSPACE}:/src" \
             -w /src \
             "${{ matrix.image }}" \
-            bash -lc "${{ matrix.prep_cmd }} && bash packaging/rpm/build-rpm.sh '${{ steps.ver.outputs.version }}' '${{ matrix.dist_tag }}' 'dist'"
+            bash -lc 'set -euo pipefail; eval "$PREP_CMD"; bash packaging/rpm/build-rpm.sh "$PKG_VERSION" "$DIST_TAG" "dist"'
 
       - name: Upload RPM artifact
         uses: actions/upload-artifact@v4
