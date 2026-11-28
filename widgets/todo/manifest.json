@@ -1,0 +1,10 @@
+{
+  "id": "todo",
+  "name": "待办清单",
+  "description": "轻量可勾选待办事项与快捷新增，本地自动持久化",
+  "page": "home",
+  "order": 10,
+  "weight": 1.08,
+  "enabled": true,
+  "entry": "Widget.qml"
+}

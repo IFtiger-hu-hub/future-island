@@ -1,0 +1,10 @@
+{
+  "id": "sys-monitor",
+  "name": "系统监控",
+  "description": "实时监测 CPU / Intel 核显 GPU / 内存环形表及磁盘占用（零独显唤醒）",
+  "page": "home",
+  "order": 40,
+  "weight": 1.28,
+  "enabled": true,
+  "entry": "Widget.qml"
+}

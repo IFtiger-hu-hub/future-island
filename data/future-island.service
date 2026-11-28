@@ -1,0 +1,13 @@
+[Unit]
+Description=Future Island Dynamic Workbench for KDE Plasma 6 (Wayland)
+After=graphical-session.target plasma-kwin_wayland.service
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/future-island
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target

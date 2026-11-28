@@ -1,0 +1,10 @@
+{
+  "id": "media-player",
+  "name": "音乐控制",
+  "description": "基于 MPRIS2 D-Bus 事件驱动的媒体卡片（零轮询）",
+  "page": "home",
+  "order": 50,
+  "weight": 1.15,
+  "enabled": true,
+  "entry": "Widget.qml"
+}

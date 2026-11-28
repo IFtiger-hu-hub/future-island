@@ -1,0 +1,11 @@
+{
+  "id": "pomodoro",
+  "name": "番茄专注",
+  "description": "第二工作台示例插件：多档专注倒计时与完成提醒",
+  "page": "focus",
+  "order": 10,
+  "weight": 2.0,
+  "preferredWidth": 460,
+  "enabled": true,
+  "entry": "Widget.qml"
+}

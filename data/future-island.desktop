@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Future Island
+GenericName=Dynamic Island Workbench
+Comment=Lightweight Dynamic Island floating workbench for KDE Plasma 6 (Wayland)
+Exec=/usr/bin/future-island
+Icon=future-island
+Terminal=false
+Type=Application
+Categories=Utility;Qt;KDE;
+Keywords=island;widget;workbench;plasma;wayland;
+StartupNotify=false
+X-KDE-Wayland-Interfaces=zwlr_layer_shell_v1

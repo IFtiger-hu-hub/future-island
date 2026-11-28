@@ -1,0 +1,8 @@
+build/
+dist/
+rpmbuild/
+*.rpm
+*.user
+*.autosave
+.cache/
+compile_commands.json

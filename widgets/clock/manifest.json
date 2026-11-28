@@ -1,0 +1,10 @@
+{
+  "id": "clock",
+  "name": "日期大时钟",
+  "description": "居中极简日期与大号等宽时间显示，收起时自动停止刷新",
+  "page": "home",
+  "order": 30,
+  "weight": 0.92,
+  "enabled": true,
+  "entry": "Widget.qml"
+}

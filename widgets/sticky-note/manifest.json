@@ -1,0 +1,10 @@
+{
+  "id": "sticky-note",
+  "name": "桌面短记",
+  "description": "柔和护眼便利贴卡片，支持实时编辑与防抖自动保存",
+  "page": "home",
+  "order": 20,
+  "weight": 0.95,
+  "enabled": true,
+  "entry": "Widget.qml"
+}
